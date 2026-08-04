@@ -1,0 +1,122 @@
+.admin-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.stat-card span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.stat-card strong {
+  font-size: 1.75rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.stat-card.highlight strong {
+  color: var(--accent);
+}
+
+.coach-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.coach-stat-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 140px;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .coach-stat-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bar-track {
+  height: 10px;
+  background: var(--surface-elevated);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--reserved), var(--accent));
+  border-radius: 999px;
+}
+
+.confirmation .confirm-details {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.confirmation .confirm-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.confirmation dt {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.confirmation dd {
+  font-weight: 600;
+  text-align: right;
+}
+
+.summary-box {
+  background: var(--surface-elevated);
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid var(--border);
+}
+
+.summary-box div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.summary-box strong {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.segment-note {
+  margin-top: 0.65rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}

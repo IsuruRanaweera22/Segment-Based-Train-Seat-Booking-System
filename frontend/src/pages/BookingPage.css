@@ -1,0 +1,70 @@
+.booking-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero {
+  background:
+    linear-gradient(135deg, rgba(36, 48, 68, 0.95), rgba(26, 35, 50, 0.98)),
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200"><path d="M0 120 Q200 40 400 100 T800 80 L800 200 L0 200Z" fill="%235b8def" opacity="0.08"/></svg>');
+  background-size: cover;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin: 0.75rem 0 0.5rem;
+}
+
+.hero p {
+  color: var(--text-muted);
+  max-width: 620px;
+}
+
+.journey-card {
+  margin-top: 0.25rem;
+}
+
+.journey-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.fare-preview {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  color: var(--text-muted);
+}
+
+.fare-preview strong {
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.empty-selection {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.booking-panel {
+  position: sticky;
+  top: 96px;
+}
